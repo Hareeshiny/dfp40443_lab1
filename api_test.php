@@ -1,4 +1,3 @@
-
 <?php
 // Maklum balas JSON bergaya REST | REST-style JSON response
 date_default_timezone_set('Asia/Kuala_Lumpur');
